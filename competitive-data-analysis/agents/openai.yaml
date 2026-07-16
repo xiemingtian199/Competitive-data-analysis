@@ -1,0 +1,4 @@
+interface:
+  display_name: "电商竞品数据分析"
+  short_description: "把竞品素材整理为可核验的产品竞争力对比、证据缺口与增长建议"
+  default_prompt: "Use $competitive-data-analysis 分析这些电商产品文件夹，对比我品与竞品并输出可核验的增长行动方案。"
